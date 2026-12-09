@@ -1,20 +1,20 @@
 {
-  "name": "iflow_mcp_aws_pricing_mcp",
-  "package": "iflow-mcp_aws-pricing-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة iflow_mcp_aws_pricing_mcp — مكتبة lambda للغة APL للغة APL",
-  "description": "مكتبة lambda للغة APL. كلمات عربية للغة APL تلف حزمة lambda.",
-  "entry": "iflow_mcp_aws_pricing_mcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iflow-mcp_aws-pricing-mcp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iflow_mcp_aws_pricing_mcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iflow_mcp_aws_pricing_mcp"
+ "name": "iflow_mcp_aws_pricing_mcp",
+ "package": "iflow-mcp_aws-pricing-mcp",
+ "version": "1.0.0",
+ "title": "مكتبة iflow_mcp_aws_pricing_mcp للغة APL",
+ "description": "مكتبة lambda للغة APL. كلمات عربية للغة APL تلف حزمة lambda.",
+ "entry": "iflow_mcp_aws_pricing_mcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iflow-mcp_aws-pricing-mcp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iflow_mcp_aws_pricing_mcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iflow_mcp_aws_pricing_mcp"
 }
